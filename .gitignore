@@ -1,0 +1,28 @@
+# Maven
+target/
+dependency-reduced-pom.xml
+
+# Compiled class files
+*.class
+
+# SQLite database (generated at runtime)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
